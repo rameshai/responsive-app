@@ -1,0 +1,53 @@
+/* Make entire app full width */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Global */
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* Home section */
+.home {
+  width: 100%;              /* <--- IMPORTANT */
+  max-width: 100%;          /* <--- IMPORTANT */
+  padding: 20px;
+  text-align: center;
+}
+
+/* Cards grid */
+.cards {
+  width: 100%;              /* <--- FULL WIDTH FIX */
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  margin-top: 25px;
+}
+
+/* Single Card */
+.card {
+  background: #f2f2f2;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+/* Mobile adjustments */
+@media (max-width: 480px) {
+  .home h1 {
+    font-size: 24px;
+  }
+
+  .card {
+    padding: 15px;
+  }
+}
